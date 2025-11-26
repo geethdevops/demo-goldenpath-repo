@@ -1,0 +1,11 @@
+piVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: demo-golden template-repo
+  description: Demo Repo
+  annotations:
+    github.com/project-slug: /
+spec:
+  type: service
+  owner: geethdevops
+  lifecycle: experimental
